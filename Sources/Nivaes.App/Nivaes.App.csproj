@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Library</OutputType>
-    <TargetFrameworks>net10.0</TargetFrameworks>
+    <TargetFramework>$(_CommonTargets)</TargetFramework>
 
     <AssemblyName>Nivaes.App</AssemblyName>
     <RootNamespace>Nivaes.App</RootNamespace>
@@ -38,8 +38,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="MemoryPack" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
     <PackageReference Include="Nivaes.Extensions" />
+    <PackageReference Include="Nivaes.Serializer" />
     <PackageReference Include="ValiCraft" />
     <ProjectReference Include="..\Nivaes.App.SourceGenerator\Nivaes.App.SourceGenerator.csproj">
       <OutputItemType>Analyzer</OutputItemType>
